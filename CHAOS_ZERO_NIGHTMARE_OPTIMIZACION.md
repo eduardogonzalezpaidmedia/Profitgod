@@ -58,18 +58,36 @@ Conclusión **[META]**: todas las fuentes recientes sitúan a tus 6 personajes d
 - **[CONFIRMADO-SNIPPET]** Carta clave: *Quiver Reload* (roba/encadena *Homing Arrows*); una mejora puede dar +50 % multiplicativo a *Homing Arrows* según una guía.
 - **[META]** *Quiver Reload* epifanía E1 o E4 (E4 brilla en grupos: 2 flechas extra al derrotar enemigo, hasta 5 veces por turno).
 - **[META]** *Big Game Ranger*: guías discrepan (II por robo extra en T1; E2 para sub-DPS, E3 para DPS principal).
-- Sin verificar: *Vortex Arrow*, *Draw & Release*, *Plasma Rain*. **No confirmo que los nombres/efectos sean los actuales.**
+- **[CONFIRMADO-CAPTURA]** *Vortex Arrow*, *Plasma Rain*, *Quiver Reload* y *Big Game Ranger* existen con esos nombres en Prydwen. *Draw & Release* **no aparece** en el mazo de ejemplo de Prydwen: sin verificar. Efectos de texto: sin verificar.
 
 ### Hugo
 - **[CONFIRMADO-SNIPPET]** Núcleo: *Hunting Instincts* (varias copias, mantiene "Commence the Hunt"), con *Quick Fix* y *Dingo Howling* para robo. Prioridad de duplicar: Hunting Instincts > Quick Fix > Dingo Howling.
 - **[META]** *Dingo Howling*: elegir epifanía "3" con muchas copias de Hunting Instincts, "5" si no.
-- Sin verificar: *Fixer's Approach*, *Persona*, *Defense System*, y el efecto exacto de *Quick Fix*.
+- **[CONFIRMADO-CAPTURA]** *Fixer's Approach* (Upgrade) y *Persona* (Attack) existen y están en el mazo de ejemplo de Prydwen. *Defense System* **no aparece** ahí: sin verificar. Efecto exacto de *Quick Fix*: sin verificar.
 
 ### Cassius
 - **[CONFIRMADO-SNIPPET]** Núcleo: *Pop Eyed Popper* (epifanía IV, permite elegir la Quest), *Devil Dice* (ciclo; Moral + reducción de coste), *Shuffle* (Moral permanente con la epifanía común adecuada).
 - **[META]** *Mana Field*: curación; varias guías lo eliminan salvo para builds con *Clover of the Forest*. *Dice Trick*: versión base con "3 Moral por 1 turno".
 - **[META]** Epifanías de pico citadas por una guía: Pop Eyed Popper IV, Devil Dice V, Dice Trick V, Shuffle III (puede ser antiguo).
-- *Reorganize*: aparece en listas de Prydwen según un extracto.
+- **[CONFIRMADO-CAPTURA]** *Reorganize* (Skill) y *Persona* (Attack) están en el mazo de ejemplo de Prydwen. *Mana Field* **no aparece** ahí, coherente con las guías que lo eliminan.
+
+### Mazos de ejemplo de Prydwen (de tus capturas, 2 dic 2026) — [CONFIRMADO-CAPTURA]
+
+El número a la izquierda de cada carta parece ser el coste (**[HIPÓTESIS]**, la captura no lo rotula) y el sufijo romano el nivel de epifanía/mejora.
+
+| Personaje | Cartas (copias) |
+|---|---|
+| **Hilde** (7 cartas) | Quiver Reload I (Skill) **x4**; Plasma Rain I (Attack); Big Game Ranger II (Upgrade, coste 0); Vortex Arrow (Attack) |
+| **Hugo** (7 cartas) | Hunting Instincts III (Upgrade); Hunting Instincts II (Upgrade); Quick Fix (Attack) **x2**; Dingo Howling V (Skill); Fixer's Approach (Upgrade); Persona (Attack) |
+| **Cassius** (8 cartas) | Pop Eyed Popper IV (Upgrade, coste 0); Devil Dice (Attack) **x3**; Shuffle (Skill); Dice Trick (Attack, coste 2); Persona (Attack); Reorganize (Skill) |
+
+Lectura:
+- Los tres mazos son **muy finos (7-8 cartas)**: el ciclo rápido es el principio de construcción. **[META]**
+- Hilde basa su mazo en **4 copias de Quiver Reload**; el resto son una carta de cada.
+- Hugo lleva *Hunting Instincts* en **dos versiones distintas** (II y III) a la vez.
+- *Persona* aparece en Hugo y en Cassius, con la insignia gris: puede ser una carta genérica/inicial (**[HIPÓTESIS]**).
+- Las tres capturas muestran **"No Fragments"** o no muestran la sección de fragmentos completa; no aporta datos de Memory Fragments.
+- El botón de copia de la captura de Cassius muestra el texto "…Hilde deck", pero las cartas son de Cassius: lo trato como texto parcial de la página.
 
 > Mejoras prioritarias por carta, cartas a eliminar y errores comunes: **no puedo darlos con fiabilidad sin la página de Prydwen/tus mazos reales.** No voy a inventarlos.
 
