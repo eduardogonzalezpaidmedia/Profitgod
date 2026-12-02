@@ -1,0 +1,148 @@
+# Chaos Zero Nightmare — Optimización de cuenta (Dic 2026)
+
+> **Estado: VERSIÓN PARCIAL, honesta.** Prydwen (la fuente que pediste) está detrás de un desafío anti-bot de Cloudflare (HTTP 403, `cf-mitigated: challenge`) y no pude leer sus páginas de personajes, Partners, Memory Fragments ni Manifest Ego. No evadí esa protección. Todo lo que sigue se limita a:
+> - **[CONFIRMADO-SNIPPET]**: aparece en resultados de búsqueda recientes (extractos, no páginas leídas completas).
+> - **[META]**: recomendación de guías de terceros; puede discrepar entre fuentes.
+> - **[HIPÓTESIS]**: razonamiento mío que requiere comprobarse en tu cuenta.
+>
+> **No incluyo** porcentajes, costes de AP, efectos de Manifest Ego ni sets de Memory Fragments que no pude verificar. Ver sección 11 para lo que necesito de ti.
+
+---
+
+## 1. Análisis de tu cuenta
+
+| Personaje | Nv | ME | Lectura |
+|---|---|---|---|
+| Hilde | 61 | E0 | Carry principal (Ranger). Sin ME ni Partner exclusiva: mayor margen de mejora. |
+| Hugo | 60 | E1 | Segundo atacante / "payoff" de ataques ajenos. Con su Partner exclusiva. |
+| Cassius | 60 | E6 | Soporte; ya al máximo. Tu pieza más sólida. |
+| Veronica | 60 | E2 | Listada S en al menos una tier list (oct. 2026) y SS en otra. |
+| Mei Lin | 60 | E1 | Core del equipo B. |
+| Mika | 60 | E2 | SS en una lista, D en otra de 2025 → fuentes contradictorias. |
+| Nia | 1 | E3 | Nv. 1: el E3 solo rinde cuando la subas. Listada SS/top por varias fuentes recientes. |
+| Narja | 1 | E0 | Sin invertir. "Tenebria Narja" aparece en S; confirma que es la misma unidad. |
+| Anika, Amir, Renoa, Orlea | 1 | ? | Sin evaluar. Orlea figuraba en top en una lista de sept. 2025 (antigua). |
+
+Hallazgo clave **[HIPÓTESIS]**: tienes 6 unidades en nv. 60 y 5-6 en nv. 1. El mayor retorno inmediato no es Manifest Ego, sino **subir el nivel de Nia** (E3 ya pagado) si es una opción realista, y completar Hilde (nv. 61, E0, sin Partner).
+
+## 2. Tier de tus personajes (fuentes en conflicto)
+
+| Fuente | Resultado |
+|---|---|
+| BlueStacks (oct. 2026) | SS: Nia, Heidemarie, Selena. S: Hilde, Hugo, Veronica, Tenebria Narja. Cassius SS como soporte "más flexible". |
+| Pockettactics | SS: Mika, Veronica, Nia (entre otros). |
+| Lista sept. 2025 (antigua) | Top: Orlea, Mei Lin. D: Nia, Mika. **No usar como actual.** |
+| Prydwen | Ranking basado en Dimensional Twilight; dice que la separación entre tiers es pequeña. **No pude leer los placements.** |
+
+Conclusión **[META]**: todas las fuentes recientes sitúan a tus 6 personajes de nv. 60 y a Nia en S o superior. La elección de equipo depende más de sinergia y construcción que del tier.
+
+## 3. Mejores equipos posibles
+
+### Equipo A — Hilde / Hugo / Cassius (principal)
+- **[CONFIRMADO-SNIPPET]** Hilde y Hugo/Cassius aparecen juntos como mejores compañeros en varias guías; el seguimiento de Hugo ("Commence the Hunt") reacciona a ataques de aliados.
+- **[CONFIRMADO-SNIPPET]** Núcleo de Hilde: *Quiver Reload* roba *Homing Arrows*; *Big Game Ranger* genera *Zero In*.
+- **[HIPÓTESIS]** Es el mejor equilibrio daño/consistencia con lo que tienes, porque Cassius E6 cubre ciclo de mano y control.
+
+### Equipo B — Mei Lin / Veronica / Mika (supervivencia)
+- **[HIPÓTESIS]** Sin poder verificar sus kits, no puedo cuantificar daño sostenido, curación ni AP. Pásame capturas (sección 11).
+
+### Equipo C — Hilde / Hugo / Nia
+- **Nia E3 vs. Cassius E6**: **no puedo resolverlo sin leer ambos kits**. Criterio para decidir: (1) ¿Nia aporta ataques extra baratos que activen a Hugo? (2) ¿Cassius da el ciclo de mano que Hilde y Hugo necesitan? Prueba ambos contra el mismo jefe y compara turnos hasta victoria y daño recibido.
+
+### Mejor equipo definitivo (provisional)
+**Hilde / Hugo / Cassius.** Cambia a Nia solo si las pruebas muestran más daño sin perder supervivencia **[HIPÓTESIS]**.
+
+## 4. Mazos — lo que sí está respaldado
+
+### Hilde
+- **[CONFIRMADO-SNIPPET]** Carta clave: *Quiver Reload* (roba/encadena *Homing Arrows*); una mejora puede dar +50 % multiplicativo a *Homing Arrows* según una guía.
+- **[META]** *Quiver Reload* epifanía E1 o E4 (E4 brilla en grupos: 2 flechas extra al derrotar enemigo, hasta 5 veces por turno).
+- **[META]** *Big Game Ranger*: guías discrepan (II por robo extra en T1; E2 para sub-DPS, E3 para DPS principal).
+- Sin verificar: *Vortex Arrow*, *Draw & Release*, *Plasma Rain*. **No confirmo que los nombres/efectos sean los actuales.**
+
+### Hugo
+- **[CONFIRMADO-SNIPPET]** Núcleo: *Hunting Instincts* (varias copias, mantiene "Commence the Hunt"), con *Quick Fix* y *Dingo Howling* para robo. Prioridad de duplicar: Hunting Instincts > Quick Fix > Dingo Howling.
+- **[META]** *Dingo Howling*: elegir epifanía "3" con muchas copias de Hunting Instincts, "5" si no.
+- Sin verificar: *Fixer's Approach*, *Persona*, *Defense System*, y el efecto exacto de *Quick Fix*.
+
+### Cassius
+- **[CONFIRMADO-SNIPPET]** Núcleo: *Pop Eyed Popper* (epifanía IV, permite elegir la Quest), *Devil Dice* (ciclo; Moral + reducción de coste), *Shuffle* (Moral permanente con la epifanía común adecuada).
+- **[META]** *Mana Field*: curación; varias guías lo eliminan salvo para builds con *Clover of the Forest*. *Dice Trick*: versión base con "3 Moral por 1 turno".
+- **[META]** Epifanías de pico citadas por una guía: Pop Eyed Popper IV, Devil Dice V, Dice Trick V, Shuffle III (puede ser antiguo).
+- *Reorganize*: aparece en listas de Prydwen según un extracto.
+
+> Mejoras prioritarias por carta, cartas a eliminar y errores comunes: **no puedo darlos con fiabilidad sin la página de Prydwen/tus mazos reales.** No voy a inventarlos.
+
+## 5. Partners
+
+| Personaje | Mejor | Alternativas citadas | Estado |
+|---|---|---|---|
+| Hugo | Tu exclusiva (confirmada por ti) | — | Tienes |
+| Hilde | **No verificado** | Guías mencionan "Eunie, Hugo, Cassius" como mejores *compañeros*; el término Partner vs. compañero es ambiguo en el extracto | Sin exclusiva |
+| Cassius, Nia, Veronica, Mei Lin, Mika | No verificado | — | Pendiente |
+
+**[CONFIRMADO-SNIPPET]** Para Hugo, guías distintas mencionan Tina, Cassius, Heidemarie, Rosaria y Tressa como *compañeros* sinérgicos (Heidemarie: Sword Rain activa Commence the Hunt hasta 5 veces; Tressa: Shadow Dagger gratis). No confundir con Partners (equipo/arma): necesito la lista real.
+
+## 6. Memory Fragments
+
+**[CONFIRMADO-SNIPPET]** Las fuentes **se contradicen**: una dice que no hay sets oficiales específicos para Hilde; otra llama a "Battlefield Evolution" el set definitivo. No lo recomiendo hasta ver el texto del set en tu juego.
+
+Criterios generales **[HIPÓTESIS]**: daño explosivo → priorizar estadísticas ofensivas en el carry; supervivencia → HP/Defensa en soportes. Sin nombres de sets ni stats principales verificados.
+
+## 7. Prioridades de Manifest Ego (método, no cifras)
+
+Sin los efectos reales de cada E, ordeno por **lógica de sinergia [HIPÓTESIS]**:
+
+| Orden | Inversión | Razonamiento | A verificar |
+|---|---|---|---|
+| 1 | Hilde E0 → E2 | Es el carry con 0 inversión y alimenta a Hugo. | Efectos de E1 y E2 |
+| 2 | Hugo E1 → E2 | Rinde si Hilde genera más ataques. | Efecto de E2 |
+| 3 | Nia: subir nivel antes que E4 | Nv. 1: el E3 no se aprovecha. | Kit de Nia |
+| 4 | Veronica / Mika E2 → E4 | Solo si el equipo B será tu contenido principal. | Efectos E3-E4 |
+| 5 | Hilde/Hugo E2 → E4 | Costoso; evaluar tras ver resultados de 1-2. | Coste y efectos |
+
+Para "rendimiento por recurso": necesito el coste en copias/recursos de cada nivel y el texto de cada efecto. Con eso calculo la tabla real.
+
+## 8. Rotaciones (esquema general **[HIPÓTESIS]**)
+
+- **Jefe único:** turno 1 robo/ciclo (Cassius: Devil Dice/Shuffle), montar stacks (Hunting Instincts), desplegar Quiver Reload → Homing Arrows con Hugo reaccionando; defender cuando el jefe anuncie su ataque peligroso.
+- **Grupos:** Quiver Reload E4 (si lo tienes) por la regla de flechas extra al derrotar enemigos.
+- **Combates largos / mucha Moral:** Cassius mantiene reducción de Moral y robo; sostén con curación del equipo B si el A falla.
+- Cifras exactas de AP: pendiente de verificar.
+
+## 9. Plan de inversión por etapas
+
+1. **Ya:** probar A vs. C en un jefe y registrar resultados. Subir de nivel a Nia si es viable.
+2. **Siguiente:** Hilde E0 → E2 (si el texto de efectos lo respalda).
+3. **Después:** Hugo E1 → E2; obtener Partner de Hilde (identificada en Prydwen).
+4. **Más tarde:** E4 de Hilde/Hugo, o Veronica/Mika si juegas equipo B.
+
+## 10. Tabla de prioridades
+
+| # | Qué | Por qué | Confianza |
+|---|---|---|---|
+| 1 | Verificar efectos E1-E4 de Hilde y Hugo | Decide toda la tabla | — |
+| 2 | Hilde → E2 | Carry sin inversión | Media-baja |
+| 3 | Partner de Hilde | Aún sin identificar | — |
+| 4 | Nia nv. 1 → nivel jugable | E3 ya pagado | Media |
+| 5 | Hugo → E2 | Dependiente de Hilde | Media-baja |
+| 6 | Veronica / Mika E4 | Solo para equipo B | Baja |
+
+## 11. Lo que necesito de ti (capturas o texto pegado)
+
+1. Página de Prydwen (o texto copiado) de **Hilde, Hugo, Cassius**: Manifest Ego, cartas, Partners, Memory Fragments.
+2. Kits de **Nia, Veronica, Mei Lin, Mika** (habilidades + efectos de cada ME).
+3. Lista de tus **Partners** y **Memory Fragments** actuales (nombres, sets, stats).
+4. Mazo actual de Hilde, Hugo y Cassius, con epifanías.
+5. Coste en recursos de cada nivel de Manifest Ego.
+6. Contenido de la temporada actual y jefe objetivo.
+
+## Fuentes
+
+- [Prydwen — Tier list](https://www.prydwen.gg/chaos-zero-nightmare/tier-list) (bloqueada al acceso automático)
+- [Prydwen — Hilde](https://www.prydwen.gg/chaos-zero-nightmare/characters/hilde), [Hugo](https://www.prydwen.gg/chaos-zero-nightmare/characters/hugo), [Cassius](https://www.prydwen.gg/chaos-zero-nightmare/characters/cassius) (solo vistas en resultados de búsqueda)
+- [BlueStacks tier list](https://www.bluestacks.com/blog/game-guides/chaos-zero-nightmare/cznm-tier-list-en.html)
+- [Pockettactics tier list](https://www.pockettactics.com/chaos-zero-nightmare/tier-list)
+- [Game8 — Hilde](https://game8.co/games/Chaos-Zero-Nightmare/archives/613134), [Hugo](https://game8.co/games/Chaos-Zero-Nightmare/archives/560566), [Cassius](https://game8.co/games/Chaos-Zero-Nightmare/archives/560967)
+- [czn.gg Hilde](https://czn.gg/hilde/), [Hugo](https://czn.gg/hugo/), [Cassius](https://czn.gg/cassius/)
+- [LDPlayer — Hilde](https://www.ldplayer.net/blog/chaos-zero-nightmare-hilde-build-guide.html)
