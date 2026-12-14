@@ -11,19 +11,39 @@
 
 ## 1. Análisis de tu cuenta
 
-| Personaje | Nv | ME | Lectura |
-|---|---|---|---|
-| Hilde | 61 | E0 | Carry principal (Ranger). Sin ME ni Partner exclusiva: mayor margen de mejora. |
-| Hugo | 60 | E1 | Segundo atacante / "payoff" de ataques ajenos. Con su Partner exclusiva. |
-| Cassius | 60 | E6 | Soporte; ya al máximo. Tu pieza más sólida. |
-| Veronica | 60 | E2 | Listada S en al menos una tier list (oct. 2026) y SS en otra. |
-| Mei Lin | 60 | E1 | Core del equipo B. |
-| Mika | 60 | E2 | SS en una lista, D en otra de 2025 → fuentes contradictorias. |
-| Nia | 1 | E3 | Nv. 1: el E3 solo rinde cuando la subas. Listada SS/top por varias fuentes recientes. |
-| Narja | 1 | E0 | Sin invertir. "Tenebria Narja" aparece en S; confirma que es la misma unidad. |
-| Anika, Amir, Renoa, Orlea | 1 | ? | Sin evaluar. Orlea figuraba en top en una lista de sept. 2025 (antigua). |
+**Fuente del roster: capturas de la Combatant List y de Ego Manifestation (dic 2026) — [CONFIRMADO-CAPTURA].** Los atributos salen de los iconos de color; solo los de Hilde, Hugo y Cassius los contrasté con Prydwen, el resto es **[HIPÓTESIS]** por icono.
 
-Hallazgo clave **[HIPÓTESIS]**: tienes 6 unidades en nv. 60 y 5-6 en nv. 1. El mayor retorno inmediato no es Manifest Ego, sino **subir el nivel de Nia** (E3 ya pagado) si es una opción realista, y completar Hilde (nv. 61, E0, sin Partner).
+Mapa de iconos: sol naranja = Instinct, estrella verde = Order, espiral morada = Void, llama roja = Passion, balanza azul = Justice.
+
+| Personaje | Nv | Atributo | ME | Fuente del ME | Lectura |
+|---|---|---|---|---|---|
+| Hilde | 61 | Instinct | E0 | tú | Carry principal (Ranger). Sin ME ni Partner exclusiva: mayor margen de mejora. |
+| Hugo | 60 | Order | E1 | tú | Segundo atacante / "payoff" de ataques ajenos. Con su Partner exclusiva. |
+| Cassius | 60 | Instinct | E6 | tú | Soporte; ya al máximo. Tu pieza más sólida. |
+| **Beryl** | 60 | **Justice** | **E6** | captura | **Máximo ME y atributo débil de Waltraute.** Ver sección 3, Equipo D. |
+| **Selena** | 60 | Passion | **E3** | captura | SS en una tier list de oct. 2026 (BlueStacks). |
+| Mika | 60 | Justice | **E1** | captura (tú dijiste E2) | **Discrepancia**: la pantalla muestra solo la casilla 01 encendida. Confirmar. |
+| Veronica | 60 | Passion | E2 | tú | Listada S en al menos una tier list (oct. 2026) y SS en otra. |
+| Mei Lin | 60 | Passion | E1 | tú | Core del equipo B. |
+| **Narja** | **60** | Instinct | E0 | tú | **Corrección: es nivel 60, no 1.** "Tenebria Narja" aparece en S; confirma que es la misma unidad. |
+| **Rei** | 60 | Void | ? | — | Nuevo en el análisis. Sin datos. |
+| **Fei** | 60 | Void | ? | — | Nuevo. Game8 tiene guía propia. |
+| **Rin** | 60 | Void | ? | — | Nuevo. Sin datos. |
+| **Maribell** | 60 | Passion | ? | — | Nuevo. Sin datos. |
+| **Tiphera** | 55 | Order | ? | — | Nuevo. Sin datos. |
+| **Tressa** | 50 | Void | ? | — | Una guía la cita como pareja de Hugo (Shadow Dagger gratis activan *Commence the Hunt*). **[META]** |
+| Nia | 1 | Instinct | E3 | tú | Nv. 1: el E3 solo rinde cuando la subas. Listada SS/top por varias fuentes recientes. |
+| Anika | 1 | Order | ? | — | Sin evaluar. |
+| Amir | 1 | Order | ? | — | Sin evaluar. |
+| Renoa | 1 | Void | ? | — | Sin evaluar. |
+| Orlea | 1 | Instinct | ? | — | Figuraba en top en una lista de sept. 2025 (antigua). |
+| Dahlia, Kayron, Lucas, Owen | 1 | Justice, Void, Passion, Passion | ? | — | Sin evaluar. |
+
+Notas:
+- El hexágono "00/01" de las tarjetas (Hilde marca 01, el resto 00) **no coincide con tus niveles de ME** (Cassius es E6 y marca 00): no lo uso.
+- Lo que se cuenta como ME en la captura son las casillas 01–06 encendidas con estrella dorada.
+
+Hallazgo clave **[HIPÓTESIS]**: tienes **14 unidades en nv. 55 o más** (no 6), así que el roster es bastante más amplio que el que partía mi análisis inicial. Beryl E6 y Selena E3 ya tienen inversión alta; el mayor retorno inmediato puede estar en **usarlas** antes que en gastar copias nuevas, además de subir el nivel de Nia (E3 ya pagado) y completar Hilde (nv. 61, E0, sin Partner).
 
 ## 2. Tier de tus personajes (fuentes en conflicto)
 
@@ -48,6 +68,12 @@ Conclusión **[META]**: todas las fuentes recientes sitúan a tus 6 personajes d
 
 ### Equipo C — Hilde / Hugo / Nia
 - **Nia E3 vs. Cassius E6**: **no puedo resolverlo sin leer ambos kits**. Criterio para decidir: (1) ¿Nia aporta ataques extra baratos que activen a Hugo? (2) ¿Cassius da el ciclo de mano que Hilde y Hugo necesitan? Prueba ambos contra el mismo jefe y compara turnos hasta victoria y daño recibido.
+
+### Equipo D — con Beryl (nuevo; sobre todo para Waltraute)
+- **[CONFIRMADO-CAPTURA]** Beryl: nv. 60, **E6**, atributo Justice. La debilidad de Waltraute en tu pantalla de "End of Memories" es el icono de balanza (Justice).
+- **[CONFIRMADO-SNIPPET]** Beryl es Ranger de 4★ de la facción Iron Rain. czn.gg resume su juego como "preparar, retener, explotar", cargando la mano de cartas Retain con *Guilty Pleasure* y *Heavy Weapons Specialist*. Su mazo en tu captura de Save Data: *Opening Found* ×4, *Guilty Pleasure*, *Unlimited Firepower*, *Spore Harvester*.
+- **[META]** Game8 la pone en tier S; un listado antiguo de gurugamer la ponía en A (puede haber cambiado por parches).
+- **[HIPÓTESIS]** Beryl + Cassius + un tercero (Mika, Hilde o Selena) evita subir la Discipline de Waltraute con muchos golpes baratos, que es el punto débil del equipo A. Requiere probarlo.
 
 ### Mejor equipo definitivo (provisional)
 **Hilde / Hugo / Cassius.** Cambia a Nia solo si las pruebas muestran más daño sin perder supervivencia **[HIPÓTESIS]**.
@@ -113,6 +139,7 @@ Sin los efectos reales de cada E, ordeno por **lógica de sinergia [HIPÓTESIS]*
 
 | Orden | Inversión | Razonamiento | A verificar |
 |---|---|---|---|
+| 0 | **No gastar en Beryl (E6) ni Cassius (E6)** | Ya al máximo. | — |
 | 1 | Hilde E0 → E2 | Es el carry con 0 inversión y alimenta a Hugo. | Efectos de E1 y E2 |
 | 2 | Hugo E1 → E2 | Rinde si Hilde genera más ataques. | Efecto de E2 |
 | 3 | Nia: subir nivel antes que E4 | Nv. 1: el E3 no se aprovecha. | Kit de Nia |
